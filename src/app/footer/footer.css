@@ -1,0 +1,41 @@
+/* Basic Reset and Footer Styling */
+footer {
+    background-color: #333; /* Dark background */
+    color: #fff; /* Light text color */
+    padding: 30px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-content {
+    display: flex; /* Enables Flexbox for column layout */
+    justify-content: space-between; /* Spreads the sections out */
+    max-width: 1200px; /* Limits the width of content */
+    margin: 0 auto; /* Centers the content */
+}
+
+.footer-section {
+    padding: 0 20px;
+    flex: 1; /* Gives each section equal space */
+    min-width: 200px; /* Prevents them from getting too squished */
+}
+
+/* Link Styling */
+.footer-section a {
+    color: #ccc; /* Lighter color for links */
+    text-decoration: none; /* Removes underline */
+}
+
+.footer-section a:hover {
+    color: #f0f0f0; /* Slight color change on hover */
+    text-decoration: underline;
+}
+
+/* List/Unordered List Styling */
+.footer-section ul {
+    list-style: none; /* Removes bullet points */
+    padding: 0;
+}
+
+.footer-section li {
+    margin-bottom: 10px;
+}
